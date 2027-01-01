@@ -2,6 +2,8 @@
 
 A data science course project (IT 362, King Saud University) that studies what people think about flu vaccines and classifies text as positive, neutral or negative.
 
+**Live demo:** [jood-flu-sentiment.streamlit.app](https://jood-flu-sentiment.streamlit.app) (added after the course)
+
 ## Research question
 
 What is the overall sentiment and thematic framing of flu vaccination across social media, regulatory reports and news media?
