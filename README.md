@@ -70,11 +70,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Team
-
-Jood Alkhneen, Tala Alqahtani, Shatha bin mana, Rana Alsalman and Lama Almubarak.
-Supervised by Dr. Lama Al-Sudais.
-
 ## My contribution
 
 This was a team project.
